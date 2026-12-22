@@ -1,0 +1,70 @@
+# שם באתר | קובץ המקור (terra-nova/source-photos) | כיתוב
+# ab = Airbnb, bk = Booking, we = Weekend Villa, maps = Google Maps
+
+pool-house | ab-01.jpg | הבריכה והבית
+pool-valley | ab-10.jpg | הבריכה, השמשייה והנוף לעמק
+pool-along-house | ab-16.jpg | הבריכה לאורך הבית
+pool-long | we-21.jpg | הבריכה ומיטות השיזוף
+pool-sky | bk-42.jpg | הבריכה, הדק והג'קוזי
+pool-loungers | we-27.jpg | מיטות שיזוף על הדק
+pool-fence | we-32.jpg | הבריכה המגודרת והנוף
+pool-corner | we-17.jpg | פינת ישיבה מול הבריכה
+pool-wine | bk-36.jpg | שולחן ליד הבריכה
+pool-table | we-33.jpg | שולחן ליד הבריכה
+pool-tall | maps-01.jpg | הבריכה והבית
+house-flowers | ab-04.jpg | הבית, הבריכה המגודרת והפרחים
+house-garden | we-25.jpg | הבית מהגינה
+house-slope | we-26.jpg | הבית והגינה
+house-valley | we-00.jpg | הבית והעמק
+house-street | we-08.jpg | חזית הבית מהרחוב
+entrance | we-45.jpg | הכניסה לבית
+garden-path | bk-40.jpg | השביל לצד הבית
+eve-house | we-12.jpg | הבית והבריכה בערב
+eve-pool-front | we-13.jpg | הבריכה בערב
+eve-pool | we-14.jpg | הבריכה והג'קוזי בערב
+eve-garden | we-47.jpg | הבית מהגינה בערב
+eve-stairs | we-11.jpg | הבית והחצר בערב
+eve-jacuzzi | bk-09.jpg | הג'קוזי בערב
+eve-grill | we-18.jpg | המטבח החיצוני בערב
+eve-barrel | we-20.jpg | המטבח החיצוני בערב
+jacuzzi | ab-05.jpg | ג'קוזי הספא
+sauna | ab-09.jpg | הסאונה היבשה
+sauna-yard | we-10.jpg | הסאונה בחצר
+yard-dining | ab-03.jpg | פינת האוכל בחצר
+yard-shade | bk-08.jpg | פינת האוכל, הסאונה והמטבח החיצוני
+yard-table | we-09.jpg | פינת האוכל בחצר
+grill | ab-13.jpg | המטבח החיצוני
+grill-stone | we-34.jpg | המטבח החיצוני
+grill-above | we-07.jpg | המטבח החיצוני מלמעלה
+barrels | ab-17.jpg | פינת ישיבה עם חביות
+up-living-view | we-50.jpg | הסלון במפלס העליון
+up-living | ab-15.jpg | הסלון ופינת האוכל
+up-open | ab-12.jpg | הסלון, פינת האוכל והמטבח
+up-beams | bk-04.jpg | הסלון עם תקרת הקורות
+up-dining | we-02.jpg | פינת האוכל
+up-kitchen | ab-14.jpg | המטבח במפלס העליון
+up-kitchen-side | ab-06.jpg | המטבח במפלס העליון
+up-balcony | we-03.jpg | המרפסת והנוף
+up-balcony-in | we-05.jpg | המרפסת מהסלון
+low-living | ab-08.jpg | הסלון במפלס התחתון
+low-sofa | ab-11.jpg | הסלון במפלס התחתון
+low-lounge | we-36.jpg | הסלון והמטבח
+low-dining | bk-18.jpg | פינת האוכל במפלס התחתון
+low-kitchen | we-52.jpg | המטבח במפלס התחתון
+low-hall | we-53.jpg | המטבח והסלון
+suite | ab-02.jpg | חדר שינה ביציאה לחצר
+suite-wide | we-40.jpg | חדר שינה עם פינת ישיבה
+suite-bed | we-56.jpg | חדר שינה עם פינת ישיבה
+suite-kitchenette | we-57.jpg | חדר שינה עם מטבחון
+kitchenette | bk-19.jpg | המטבחון
+bedroom | ab-07.jpg | חדר שינה
+bedroom-stone | we-49.jpg | חדר שינה
+bedroom-tv | we-01.jpg | חדר שינה
+bath | ab-18.jpg | חדר רחצה
+bath-shower | ab-19.jpg | חדר רחצה עם מקלחת
+bath-tiles | bk-27.jpg | חדר רחצה
+laundry | bk-35.jpg | מכונת הכביסה והמייבש
+espresso | bk-15.jpg | קפה ממכונת האספרסו
+
+# תמונות הפתיח (img/hero): ab-01.jpg (יום) ו-we-12.jpg (ערב), שצולמו כמעט מאותה נקודה.
+# תמונת היום יושרה לפי תמונת הערב (הזזה ופרספקטיבה בלבד) כדי שהמעבר מיום לערב יישב על אותו בית.
