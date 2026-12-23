@@ -140,7 +140,7 @@ let written = 0;
 (() => {
   const root = document.documentElement, svg = $(".hero .hw"), nib = $(".nib", svg);
   const ps = $$(".pen path", svg);
-  if (reduce) return;
+  if (reduce) { document.body.classList.add("glassed"); return; }
   document.body.classList.add("intro-on");
   const L = ps.map((p) => p.getTotalLength());
   ps.forEach((p, i) => { p.style.strokeDasharray = `${L[i]} ${L[i] + 40}`; p.style.strokeDashoffset = L[i]; p.style.visibility = "hidden"; });
@@ -162,10 +162,11 @@ let written = 0;
       at = g.p.getPointAtLength(g.len * k);
     }
     if (at) { nib.setAttribute("cx", at.x); nib.setAttribute("cy", at.y); }
-    nib.setAttribute("opacity", s < t ? 1 : Math.max(0, 1 - (s - t) / 0.35));
-    if (s < t + 0.4) return requestAnimationFrame(frame);
+    nib.setAttribute("opacity", 1);
+    if (s < t + 0.05) return requestAnimationFrame(frame);
     nib.remove();
     ps.forEach((p) => p.removeAttribute("style"));
+    document.body.classList.add("glassed");              // the light sets into glass
   };
   requestAnimationFrame(frame);
 })();
@@ -196,13 +197,60 @@ $(".drawer .x").onclick = () => { openDrawer(false); $(".burger").focus(); };
 drawer.addEventListener("click", (e) => { if (e.target === drawer || e.target.closest("a")) openDrawer(false); });
 addEventListener("keydown", (e) => { if (e.key !== "Escape") return; if (drawer.classList.contains("open")) openDrawer(false); closeLb(); });
 
+// ---------- liquid glass ----------
+// The light on a glass button follows the mouse.
+addEventListener("pointermove", (e) => {
+  const g = e.pointerType === "mouse" && e.target.closest && e.target.closest(".btn,.glass,.drop");
+  if (!g) return;
+  const r = g.getBoundingClientRect();
+  g.style.setProperty("--mx", e.clientX - r.left + "px"); g.style.setProperty("--my", e.clientY - r.top + "px");
+}, { passive: true });
+// Chrome on a computer can also bend the picture behind the glass, near its edge, like a real lens. Elsewhere the glass stays frosted.
+(() => {
+  const chromium = navigator.userAgentData && navigator.userAgentData.brands.some((b) => b.brand === "Chromium");
+  if (!chromium || !matchMedia("(hover:hover) and (pointer:fine)").matches || matchMedia("(prefers-reduced-transparency:reduce)").matches) return;
+  const NS = "http://www.w3.org/2000/svg", svg = document.createElementNS(NS, "svg");
+  svg.setAttribute("width", 0); svg.setAttribute("height", 0); svg.setAttribute("aria-hidden", "true"); svg.style.position = "absolute";
+  document.body.append(svg);
+  const map = (w, h, rad, bezel) => {          // red and green say how far, and which way, each point is pushed
+    const c = document.createElement("canvas"); c.width = w; c.height = h;
+    const x = c.getContext("2d"), im = x.createImageData(w, h), d = im.data, R = Math.min(rad, w / 2, h / 2);
+    for (let j = 0, i = 0; j < h; j++) for (let k = 0; k < w; k++, i += 4) {
+      const px = k + 0.5 - w / 2, py = j + 0.5 - h / 2, qx = Math.abs(px) - (w / 2 - R), qy = Math.abs(py) - (h / 2 - R);
+      const ox = Math.max(qx, 0), oy = Math.max(qy, 0), len = Math.hypot(ox, oy), dist = R - len - Math.min(Math.max(qx, qy), 0);
+      let nx = 0, ny = 0;
+      if (len > 0) { nx = (ox / len) * Math.sign(px); ny = (oy / len) * Math.sign(py); } else if (qx > qy) nx = Math.sign(px); else ny = Math.sign(py);
+      const m = dist < bezel ? Math.pow(1 - Math.max(dist, 0) / bezel, 2.2) : 0;
+      d[i] = 128 - nx * m * 127; d[i + 1] = 128 - ny * m * 127; d[i + 2] = 128; d[i + 3] = 255;
+    }
+    x.putImageData(im, 0, 0);
+    return c.toDataURL();
+  };
+  $$("[data-lens]").forEach((el, n) => {
+    let last = "";
+    const make = () => {
+      const w = Math.round(el.offsetWidth), h = Math.round(el.offsetHeight), key = w + "x" + h;
+      if (!w || !h || key === last) return;
+      last = key;
+      const cs = getComputedStyle(el), rad = parseFloat(cs.borderTopLeftRadius) || 0, big = h > 120;
+      let f = $("#lens" + n, svg);
+      if (!f) { f = document.createElementNS(NS, "filter"); f.id = "lens" + n; svg.append(f); }
+      for (const [a, v] of [["filterUnits", "userSpaceOnUse"], ["x", 0], ["y", 0], ["width", w], ["height", h], ["color-interpolation-filters", "sRGB"]]) f.setAttribute(a, v);
+      f.innerHTML = `<feImage href="${map(w, h, rad, big ? 34 : h * 0.42)}" x="0" y="0" width="${w}" height="${h}" preserveAspectRatio="none" result="m"/><feGaussianBlur in="SourceGraphic" stdDeviation="${big ? 9 : 2.5}" result="b"/><feDisplacementMap in="b" in2="m" scale="${big ? 70 : 46}" xChannelSelector="R" yChannelSelector="G"/>`;
+      el.style.setProperty("--lens", `url(#lens${n})`);
+      el.classList.add("lens");
+    };
+    new ResizeObserver(make).observe(el);
+  });
+})();
+
 // ---------- photos in the house section ----------
 $$(".rail").forEach((rail) => {
   const list = RAILS[rail.dataset.rail];
   rail.innerHTML = list.map((k, i) => `<figure><button type="button" data-i="${i}" aria-label="הגדלה: ${esc(PHOTOS[k][2])}">${pic(k)}</button><figcaption>${esc(PHOTOS[k][2])}</figcaption></figure>`).join("");
   const nav = document.createElement("div");
   nav.className = "rail-nav";
-  nav.innerHTML = `<button type="button" aria-label="לתמונות הקודמות"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button><button type="button" aria-label="לתמונות הבאות"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>`;
+  nav.innerHTML = `<button type="button" class="drop" aria-label="לתמונות הקודמות"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button><button type="button" class="drop" aria-label="לתמונות הבאות"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>`;
   $(".lvl-txt", rail.parentNode).append(nav);
   const [prev, next] = $$("button", nav);
   const go = (d) => rail.scrollBy({ left: -d * rail.clientWidth * 0.8, behavior: reduce ? "auto" : "smooth" });   // RTL: forward is negative

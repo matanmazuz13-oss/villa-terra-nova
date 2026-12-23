@@ -12,17 +12,17 @@
 <meta property="og:image" content="https://matanmazuz13-oss.github.io/villa-terra-nova/img/photos/pool-house.jpg">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="img/hero/day.jpg" media="(min-width: 761px)">
-<link rel="preload" as="image" href="img/hero/day-900.jpg" media="(max-width: 760px)">
+<link rel="preload" as="image" href="img/hero/day-phone.jpg" media="(max-width: 760px)">
 <script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("hw-wait"),setTimeout(function(){document.documentElement.classList.remove("hw-wait")},6000))</script>
-<link rel="stylesheet" href="css/style.css?v=20261223-e3">
+<link rel="stylesheet" href="css/style.css?v=20261223-g1">
 </head>
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
 <div class="strip" role="note"><span class="long">אתר לדוגמה בלבד. זה אינו האתר הרשמי של המקום, והמידע בו אינו מחייב</span><span class="short">אתר לדוגמה, לא האתר הרשמי. המידע אינו מחייב</span></div>
 
-<header class="head">
+<header class="head glass">
   <button class="burger" aria-label="תפריט" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
-  <a class="brand" href="#top" aria-label="וילה טרה נובה, לראש הדף"><svg viewBox="191 196 451 377" aria-hidden="true"><use href="#logo"/></svg></a>
+  <a class="brand" href="#top" aria-label="וילה טרה נובה, לראש הדף"><svg viewBox="191 196 451 372" aria-hidden="true"><use href="#logo"/></svg></a>
   <nav class="links" aria-label="ניווט ראשי">
     <a href="#house">הבית</a><a href="#pool">הבריכה</a><a href="#reviews">חוות דעת</a><a href="#know">כדאי לדעת</a><a href="#area">הסביבה</a><a href="#gallery">תמונות</a>
   </nav>
@@ -31,7 +31,7 @@
 </header>
 
 <div class="drawer" id="menu">
-  <nav aria-label="תפריט">
+  <nav class="glass dark" aria-label="תפריט">
     <button class="x" aria-label="סגירת התפריט">×</button>
     <a class="l" href="#house">הבית</a>
     <a class="l" href="#pool">הבריכה</a>
@@ -46,37 +46,51 @@
 
 <main id="main">
 <section class="hero" id="top">
+  <div class="haze" aria-hidden="true"><img class="day" src="img/hero/day-haze.jpg" alt=""><img class="eve" src="img/hero/evening-haze.jpg" alt=""></div>
+  <div class="view">
+    <picture><source media="(max-width: 760px)" srcset="img/hero/day-phone.jpg"><img class="day" src="img/hero/day.jpg" alt="וילה טרה נובה והבריכה ביום" fetchpriority="high"></picture>
+    <picture><source media="(max-width: 760px)" srcset="img/hero/evening-phone.jpg"><img class="eve" src="img/hero/evening.jpg" alt="אותו מבט בערב, הבריכה והבית מוארים"></picture>
+  </div>
   <div class="panel">
     <h1><span class="sr-only"><span lang="en">Villa Terra Nova</span>, וילה טרה נובה</span>
-      <!-- הלוגו של הווילה (גוגל מפות), מצויר מחדש לפי מידות האותיות בו. כל path הוא משיכת קו אחת, לפי סדר הכתיבה -->
-      <svg class="hw" viewBox="191 196 451 377" aria-hidden="true" focusable="false">
-        <defs><clipPath id="cut-v"><path d="M300 201.100H465V260H300Z"/></clipPath><clipPath id="cut-a"><path d="M300 190H465V248.800H300Z"/></clipPath><clipPath id="cut-roof"><path d="M192.100 270H537.300L545.700 289.900V295H192.100Z"/></clipPath><clipPath id="cut-feet"><path d="M180 270H650V434H180Z"/></clipPath><clipPath id="cut-v2"><path d="M450 452H570V580H450Z"/></clipPath><clipPath id="cut-a2"><path d="M530 440H650V571.600H530Z"/></clipPath><radialGradient id="nib"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#ffe9b8" stop-opacity=".85"/><stop offset="1" stop-color="#e3a92f" stop-opacity="0"/></radialGradient></defs>
-        <g id="logo" class="pen" fill="none" stroke="currentColor" stroke-width="12.500" stroke-miterlimit="8">
-          <g stroke-width="5.500"><g clip-path="url(#cut-v)"><path d="M309.200 193L328.200 244.100L347.500 193"/></g><path d="M356.900 201.100V248.800"/><path d="M374.300 201.100V246.100H390"/><path d="M399.900 201.100V246.100H415.700"/><g clip-path="url(#cut-a)"><path d="M416.700 256L438.700 204.400L460.400 256"/></g><path d="M427 232.600H450"/></g>
-          <g clip-path="url(#cut-roof)"><path d="M192 283.750H550"/></g><path d="M225.700 284V435.400"/>
-          <path d="M318.600 327.200H266.100V428H318.600"/><path d="M266.100 372.400H316.800"/>
-          <g clip-path="url(#cut-feet)"><path d="M347.55 320.950V434"/><path d="M347.55 327.200H366.90A25.950 25.950 0 0 1 366.90 379.100H347.55"/><path d="M360.70 379.100L404.70 442"/><path d="M432.55 320.950V434"/><path d="M432.55 327.200H451.90A25.950 25.950 0 0 1 451.90 379.100H432.55"/><path d="M445.70 379.100L489.70 442"/><path d="M496.400 444L546 329L594.050 444"/></g>
-          <path d="M224.550 564.900V462.200L312.500 554.100V452"/>
-          <path d="M400.400 456.200A52.300 52.300 0 0 0 400.400 560.800A52.300 52.300 0 0 0 400.400 456.200A52.300 52.300 0 0 0 397.400 456.286"/>
-          <g clip-path="url(#cut-v2)"><path d="M466.950 442L509 555.100L551.200 442"/></g>
-          <g clip-path="url(#cut-a2)"><path d="M539.800 582L589.400 467.400L637.600 582"/></g>
-        </g>
+      <!-- הלוגו של הווילה (גוגל מפות) לפי המידות שלו, עם קצוות עגולים. כל path הוא משיכת קו אחת, לפי סדר הכתיבה.
+           השם נכתב באור (ink) ואז נהיה זכוכית (gl) -->
+      <svg class="hw" viewBox="191 196 451 372" aria-hidden="true" focusable="false">
+        <defs><radialGradient id="nib"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#ffe9b8" stop-opacity=".85"/><stop offset="1" stop-color="#e3a92f" stop-opacity="0"/></radialGradient>
+          <filter id="glass" x="-6%" y="-6%" width="112%" height="122%" color-interpolation-filters="sRGB">
+            <feMorphology in="SourceAlpha" operator="erode" radius="1" result="core"/><feComposite in="SourceAlpha" in2="core" operator="out" result="edge"/>
+            <feColorMatrix in="edge" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .62 0" result="rim"/>
+            <feColorMatrix in="SourceAlpha" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .62 0" result="body"/>
+            <feGaussianBlur in="SourceAlpha" stdDeviation="2.800" result="dome"/>
+            <feSpecularLighting in="dome" surfaceScale="5" specularConstant="1.300" specularExponent="24" lighting-color="#fff" result="l1"><feDistantLight azimuth="235" elevation="50"/></feSpecularLighting><feComposite in="l1" in2="SourceAlpha" operator="in" result="hi"/>
+            <feSpecularLighting in="dome" surfaceScale="5" specularConstant=".8" specularExponent="30" lighting-color="#dff3ff" result="l2"><feDistantLight azimuth="55" elevation="55"/></feSpecularLighting><feComposite in="l2" in2="SourceAlpha" operator="in" result="lo"/>
+            <feGaussianBlur in="SourceAlpha" stdDeviation="7"/><feOffset dy="9"/><feColorMatrix values="0 0 0 0 .04  0 0 0 0 .09  0 0 0 0 .15  0 0 0 .5 0"/><feComposite in2="SourceAlpha" operator="out" result="shade"/>
+            <feMerge><feMergeNode in="shade"/><feMergeNode in="body"/><feMergeNode in="hi"/><feMergeNode in="lo"/><feMergeNode in="rim"/></feMerge>
+          </filter>
+        </defs>
+        <g class="ink"><g id="logo" class="pen" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+          <g stroke-width="7"><path d="M313 204.500L328.300 245.500L343.600 204.500"/><path d="M357.500 204.500V245.500"/><path d="M374.500 204.500V245.500H388.500"/><path d="M400.500 204.500V245.500H414.500"/><path d="M423 245.500L439.200 204.500L455.500 245.500"/><path d="M429 231.500H449.500"/></g>
+          <path d="M200 284H538"/><path d="M226 284V426.500"/>
+          <path d="M312 328.700H267.400V426.500H312"/><path d="M267.400 377.600H308"/>
+          <path d="M348.6 426.500V328.700H367A24.500 24.500 0 0 1 367 377.700H348.6"/><path d="M364 377.700L396.5 426.500"/><path d="M433.6 426.500V328.700H452A24.500 24.500 0 0 1 452 377.700H433.6"/><path d="M449 377.700L481.5 426.500"/><path d="M502.500 426.500L546 327L589.500 426.500"/>
+          <path d="M225.700 557.500V459.500L311.400 557.500V459.500"/>
+          <path d="M400.400 457.500A51 51 0 0 0 400.400 559.500A51 51 0 0 0 400.400 457.500"/>
+          <path d="M472 459.500L509 557.500L546 459.500"/>
+          <path d="M549 557.500L590.500 459.500L632 557.500"/>
+        </g></g>
+        <use href="#logo" class="gl" filter="url(#glass)"/>
         <circle class="nib" r="26" fill="url(#nib)" opacity="0"/>
       </svg>
     </h1>
     <p class="where">במושב יבנאל, במרחק 10 דקות נסיעה מחופיה המושלמים של הכנרת</p>
     <div class="hero-act">
       <a class="btn light" href="#contact" data-book aria-haspopup="dialog">בדיקת זמינות</a>
-      <a class="tel" data-tel dir="ltr">050-305-9306</a>
+      <a class="btn clear tel" data-tel dir="ltr" data-lens>050-305-9306</a>
     </div>
   </div>
-  <div class="view">
-    <picture><source media="(max-width: 760px)" srcset="img/hero/day-900.jpg"><img class="day" src="img/hero/day.jpg" alt="וילה טרה נובה והבריכה ביום" fetchpriority="high"></picture>
-    <picture><source media="(max-width: 760px)" srcset="img/hero/evening-900.jpg"><img class="eve" src="img/hero/evening.jpg" alt="אותו מבט בערב, הבריכה והבית מוארים"></picture>
-    <div class="sky" role="group" aria-label="הבית ביום או בערב">
-      <button type="button" data-sky="day" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.900 4.900l2.200 2.200M16.900 16.900l2.200 2.200M4.900 19.100l2.200-2.200M16.900 7.100l2.200-2.200"/></svg>יום</button>
-      <button type="button" data-sky="eve" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500Z"/></svg>ערב</button>
-    </div>
+  <div class="sky glass" data-lens role="group" aria-label="הבית ביום או בערב">
+    <button type="button" data-sky="day" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.900 4.900l2.200 2.200M16.900 16.900l2.200 2.200M4.900 19.100l2.200-2.200M16.900 7.100l2.200-2.200"/></svg>יום</button>
+    <button type="button" data-sky="eve" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500Z"/></svg>ערב</button>
   </div>
 </section>
 
@@ -96,8 +110,7 @@
     <h2>הבית</h2>
     <p class="lead">הווילה המרווחת משתרעת על 2 קומות ומציעה לינה ב-4 חדרי שינה מרווחים ונוחים. בכל קומה יש סלון נוח ומטבח מאובזר.</p>
   </div>
-  <div class="elev">
-    <div class="roof" aria-hidden="true"></div>
+  <div class="levels">
     <article class="level">
       <div class="lvl-txt">
         <h3>המפלס העליון</h3>
@@ -105,7 +118,6 @@
       </div>
       <div class="rail" data-rail="up" tabindex="0" role="group" aria-label="תמונות מהמפלס העליון"></div>
     </article>
-    <div class="slab" aria-hidden="true"></div>
     <article class="level">
       <div class="lvl-txt">
         <h3>המפלס התחתון</h3>
@@ -113,8 +125,7 @@
       </div>
       <div class="rail" data-rail="low" tabindex="0" role="group" aria-label="תמונות מהמפלס התחתון"></div>
     </article>
-    <div class="ground" aria-hidden="true"><i></i></div>
-    <article class="level out">
+    <article class="level">
       <div class="lvl-txt">
         <h3>החצר</h3>
         <p>ג'קוזי ספא מפנק, סאונה יבשה, ריהוט גן יוקרתי, מיטות שיזוף, מטבח חיצוני מאובזר ופינת ברביקיו.</p>
@@ -131,7 +142,7 @@
 
 <section class="pool" id="pool">
   <figure><img src="img/photos/eve-pool.jpg" width="1350" height="900" alt="הבריכה והג'קוזי מוארים בערב, ואורות העמק ברקע" loading="lazy"></figure>
-  <div class="pool-txt">
+  <div class="pool-txt glass dark" data-lens>
     <h2>הבריכה</h2>
     <p>בחצר הווילה בריכת שחייה פרטית מרעננת, בתקופת החורף הבריכה מחוממת ל-31 מעלות ולא מקורה.</p>
     <p>הבריכה מגודרת לבטיחות הילדים.</p>
@@ -207,6 +218,7 @@
 </section>
 
 <section class="contact" id="contact">
+  <img class="contact-bg" src="img/photos/eve-jacuzzi.jpg" width="1233" height="900" alt="" loading="lazy">
   <div class="wrap contact-grid">
     <div class="host">
       <p>נעים מאד, אני גלית ואני מתגוררת עם משפחתי האהובה ביבניאל, ממש מרחק דקות ספורות מחופיה המקסימים של הכנרת. מזה שנים אנחנו מארחים באהבה גדולה אנשים מכל העולם בווילת האירוח הקסומה שלנו. אני מזמינה אתכם לבוא ולהנות מכל הטוב הזה :)</p>
@@ -235,7 +247,7 @@
 </main>
 
 <footer class="foot">
-  <svg class="foot-logo" viewBox="191 196 451 377" role="img" aria-label="וילה טרה נובה"><use href="#logo"/></svg>
+  <svg class="foot-logo" viewBox="191 196 451 372" role="img" aria-label="וילה טרה נובה"><use href="#logo"/></svg>
   <div class="foot-txt">
     <p>מושב יבנאל</p>
     <p><a data-tel dir="ltr">050-305-9306</a></p>
@@ -276,15 +288,15 @@
   </div>
 </div>
 <div class="lb" role="dialog" aria-modal="true" aria-label="תמונה מוגדלת">
-  <button class="x" aria-label="סגירה">×</button>
-  <button class="pv" aria-label="הקודמת"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+  <button class="x glass" aria-label="סגירה">×</button>
+  <button class="pv glass" aria-label="הקודמת"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
   <figure><img alt=""><figcaption></figcaption></figure>
-  <button class="nx" aria-label="הבאה"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+  <button class="nx glass" aria-label="הבאה"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
 </div>
 <div class="cookie" role="dialog" aria-live="polite" aria-label="הודעת עוגיות" hidden>
   <p>האתר משתמש בעוגיות (Cookies) כדי לשפר את חוויית הגלישה. המשך הגלישה באתר מהווה הסכמה לכך.</p>
   <div class="cookie-btns"><button class="ok">אישור</button><button class="no">דחייה</button></div>
 </div>
-<script src="js/main.js?v=20261223-e3"></script>
+<script src="js/main.js?v=20261223-g1"></script>
 </body>
 </html>
