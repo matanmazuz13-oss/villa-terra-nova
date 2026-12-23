@@ -68,8 +68,8 @@ h3{font-size:clamp(21px,1.8vw,26px)}
 .head-tel{margin-right:auto;font-size:17px}   /* physical side: the link itself is dir=ltr */
 .head .btn{min-height:42px;font-size:16px;padding:6px 18px}
 .brand{display:block;width:0;margin-inline-end:-26px;overflow:hidden;opacity:0;visibility:hidden;transition:width .3s var(--ease),opacity .3s,margin .3s var(--ease),visibility 0s .3s}
-.brand svg{display:block;width:52px;height:56px}
-.past-hero .brand{width:52px;margin-inline-end:0;opacity:1;visibility:visible;transition:width .3s var(--ease),opacity .3s,margin .3s var(--ease)}
+.brand svg{display:block;width:64px;height:54px}
+.past-hero .brand{width:64px;margin-inline-end:0;opacity:1;visibility:visible;transition:width .3s var(--ease),opacity .3s,margin .3s var(--ease)}
 .burger{display:none;width:44px;height:44px;margin-inline-start:-10px;place-content:center;gap:9px}
 .burger i{display:block;width:26px;height:2.500px;background:currentColor}
 
@@ -84,7 +84,7 @@ h3{font-size:clamp(21px,1.8vw,26px)}
 /* ---------- hero: slate panel + the view ---------- */
 .hero{margin-top:calc(var(--strip) + var(--head));height:calc(100svh - var(--strip) - var(--head));min-height:520px;max-height:980px;display:grid;grid-template-columns:minmax(360px,2fr) 3.200fr;background:var(--panel);color:#fff;transition:background-color var(--dusk) ease-in-out}
 .panel{display:flex;flex-direction:column;justify-content:center;padding:20px 0 34px;padding-inline:var(--gutter) clamp(20px,3vw,48px);gap:clamp(18px,3.400vh,34px)}
-.hw{display:block;width:min(100%,46vh,400px);height:auto;overflow:visible}
+.hw{display:block;width:min(100%,54vh,470px);height:auto;overflow:visible}
 .where{font-size:clamp(18px,1.500vw,22px);line-height:1.5;max-width:24ch;text-wrap:balance}
 .hero-act{display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px}
 .hero-act .tel{font-size:19px;border-bottom:2px solid rgba(255,255,255,.4)}
@@ -225,7 +225,7 @@ figcaption{font-size:15px;color:var(--muted)}
 
 /* ---------- footer ---------- */
 .foot{background:var(--night);color:#e8eef2;padding:56px var(--gutter) 90px;display:grid;grid-template-columns:auto 1fr;gap:20px 48px;align-items:end}
-.foot-logo{width:132px;height:auto;color:#fff}
+.foot-logo{width:160px;height:auto;color:#fff}
 .foot-txt a:hover{text-decoration:underline;text-underline-offset:4px}
 .foot .small{grid-column:1/-1;font-size:15px;color:#b3c1cd;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;margin-top:10px}
 
@@ -296,7 +296,7 @@ figcaption{font-size:15px;color:var(--muted)}
   .head .btn{margin-inline-start:auto}
   .hero{display:flex;flex-direction:column;max-height:none;min-height:0}
   .panel{flex:none;padding-block:4px 20px;gap:12px}
-  .hw{width:min(56vw,28svh)}
+  .hw{width:min(68vw,36svh)}
   .where{font-size:18px;max-width:30ch}
   .hero-act .btn{display:none}              /* the same button is in the header, right above */
   .hero{height:auto}
@@ -334,12 +334,12 @@ figcaption{font-size:15px;color:var(--muted)}
   .lb figure{padding:60px 0 24px}
   .lb .pv,.lb .nx{top:auto;bottom:4px}
   .foot{gap:20px 28px}
-  .foot-logo{width:104px}
+  .foot-logo{width:128px}
   .cookie{padding:12px 14px;gap:12px}
   .cookie p{font-size:14px}
   .cookie-btns{flex-direction:column;gap:6px}
   .cookie button{min-height:38px}
 }
 @media (max-width:350px){.form{gap:12px 10px}.head .btn{padding:6px 12px;font-size:15px}}
-@media (max-height:560px) and (min-width:761px){.panel{gap:12px;padding-block:8px}.hw{width:min(100%,40vh)}}
+@media (max-height:560px) and (min-width:761px){.panel{gap:12px;padding-block:8px}.hw{width:min(100%,48vh)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}

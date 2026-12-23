@@ -145,9 +145,9 @@ let written = 0;
   const L = ps.map((p) => p.getTotalLength());
   ps.forEach((p, i) => { p.style.strokeDasharray = `${L[i]} ${L[i] + 40}`; p.style.strokeDashoffset = L[i]; p.style.visibility = "hidden"; });
   root.classList.remove("hw-wait");
-  const speed = L.reduce((a, b) => a + b, 0) / 1.0;        // all the strokes in about one second
+  const speed = L.reduce((a, b) => a + b, 0) / 0.8;        // the whole name in about 1.2 seconds
   let t = 0.15;
-  const seg = ps.map((p, i) => { const d = Math.max(0.045, L[i] / speed), s = { p, len: L[i], t0: t, t1: t + d }; t += d + 0.02; return s; });
+  const seg = ps.map((p, i) => { const d = Math.max(0.025, L[i] / speed), s = { p, len: L[i], t0: t, t1: t + d }; t += d + 0.005; return s; });
   written = t;
   document.body.style.setProperty("--write", t.toFixed(2) + "s");
   let start = null;
